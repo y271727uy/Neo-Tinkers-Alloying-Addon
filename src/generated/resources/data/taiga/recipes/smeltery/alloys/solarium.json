@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 180,
+      "fluid": "taiga:molten_valyrium"
+    },
+    {
+      "amount": 180,
+      "fluid": "taiga:molten_uru"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_nucleum"
+    }
+  ],
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_solarium"
+  },
+  "temperature": 1200
+}

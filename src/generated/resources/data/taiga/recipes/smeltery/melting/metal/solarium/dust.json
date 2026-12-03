@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/solarium"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/solarium"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_solarium"
+  },
+  "temperature": 1200,
+  "time": 54
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/jauxum"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_jauxum"
+  },
+  "temperature": 450,
+  "time": 16
+}

@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/karmesine"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/karmesine"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_karmesine"
+  },
+  "temperature": 450,
+  "time": 36
+}

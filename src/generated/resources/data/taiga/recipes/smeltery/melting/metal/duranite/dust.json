@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/duranite"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/duranite"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_duranite"
+  },
+  "temperature": 1100,
+  "time": 52
+}

@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/jauxum"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/jauxum"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_jauxum"
+  },
+  "temperature": 450,
+  "time": 36
+}

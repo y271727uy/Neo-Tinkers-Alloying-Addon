@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/adamant"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_adamant"
+  },
+  "temperature": 1350,
+  "time": 25
+}

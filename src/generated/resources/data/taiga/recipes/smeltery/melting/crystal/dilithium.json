@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "taiga:dilithium_crystal"
+  },
+  "result": {
+    "amount": 72,
+    "tag": "forge:molten_dilithium"
+  },
+  "temperature": 1200,
+  "time": 54
+}

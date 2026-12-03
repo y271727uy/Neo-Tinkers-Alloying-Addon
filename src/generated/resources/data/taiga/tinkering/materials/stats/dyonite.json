@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "tconstruct:binding": {},
+    "tconstruct:handle": {
+      "durability": -0.34,
+      "melee_damage": 0.0,
+      "melee_speed": 0.0,
+      "mining_speed": 0.0
+    },
+    "tconstruct:head": {
+      "durability": 900,
+      "melee_attack": 5.0,
+      "mining_speed": 6.45,
+      "mining_tier": "taiga:duranite"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/meteorite"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/meteorite"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_meteorite"
+  },
+  "temperature": 650,
+  "time": 41
+}

@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_karmesine"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_ovium"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_jauxum"
+    }
+  ],
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_terrax"
+  },
+  "temperature": 550
+}

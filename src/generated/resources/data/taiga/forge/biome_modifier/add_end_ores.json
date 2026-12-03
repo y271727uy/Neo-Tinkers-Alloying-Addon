@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": [
+    "taiga:ore_uru",
+    "taiga:ore_aurorium",
+    "taiga:ore_palladium",
+    "taiga:ore_abyssum"
+  ],
+  "step": "underground_ores"
+}

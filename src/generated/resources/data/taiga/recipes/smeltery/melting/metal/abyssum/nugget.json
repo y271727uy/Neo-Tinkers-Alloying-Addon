@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/abyssum"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_abyssum"
+  },
+  "temperature": 400,
+  "time": 15
+}

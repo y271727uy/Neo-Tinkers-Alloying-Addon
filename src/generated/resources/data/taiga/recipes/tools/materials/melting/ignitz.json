@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "taiga:ignitz",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_ignitz"
+  },
+  "temperature": 650
+}

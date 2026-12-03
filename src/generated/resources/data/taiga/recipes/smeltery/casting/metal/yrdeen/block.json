@@ -1,0 +1,11 @@
+{
+  "type": "tconstruct:casting_basin",
+  "cooling_time": 140,
+  "fluid": {
+    "amount": 810,
+    "tag": "forge:molten_yrdeen"
+  },
+  "result": {
+    "tag": "forge:storage_blocks/yrdeen"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/triberium"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/triberium"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_triberium"
+  },
+  "temperature": 250,
+  "time": 30
+}

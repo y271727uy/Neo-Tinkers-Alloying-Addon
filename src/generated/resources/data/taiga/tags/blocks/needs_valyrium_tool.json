@@ -1,0 +1,11 @@
+{
+  "values": [
+    "taiga:valyrium_ore",
+    "taiga:uru_ore",
+    "taiga:valyrium_block",
+    "taiga:uru_block",
+    "taiga:nihilite_block",
+    "taiga:nucleum_block",
+    "taiga:yrdeen_block"
+  ]
+}

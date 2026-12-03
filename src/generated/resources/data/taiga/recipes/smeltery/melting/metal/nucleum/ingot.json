@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/nucleum"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_nucleum"
+  },
+  "temperature": 190,
+  "time": 37
+}

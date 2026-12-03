@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/proxii"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/proxii"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_proxii"
+  },
+  "temperature": 450,
+  "time": 36
+}

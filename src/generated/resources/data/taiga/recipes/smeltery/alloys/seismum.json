@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 360,
+      "fluid": "tconstruct:molten_obsidian"
+    },
+    {
+      "amount": 180,
+      "fluid": "taiga:molten_triberium"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_eezo"
+    }
+  ],
+  "result": {
+    "amount": 360,
+    "tag": "forge:molten_seismum"
+  },
+  "temperature": 420
+}

@@ -1,0 +1,29 @@
+{
+  "color": "FF372C49",
+  "fallbacks": [
+    "metal"
+  ],
+  "generator": {
+    "supported_stats": [
+      "tconstruct:head",
+      "tconstruct:handle",
+      "tconstruct:binding",
+      "tconstruct:repair_kit"
+    ],
+    "transformer": {
+      "type": "tconstruct:recolor_sprite",
+      "color_mapping": {
+        "type": "tconstruct:grey_to_color",
+        "palette": {
+          "000": "FF000000",
+          "063": "FF0D0B12",
+          "102": "FF181320",
+          "140": "FF231C2F",
+          "178": "FF2E253E",
+          "216": "FF372C49",
+          "255": "FF9B95A4"
+        }
+      }
+    }
+  }
+}

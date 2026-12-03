@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 270,
+      "fluid": "taiga:molten_palladium"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_duranite"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_osram"
+    }
+  ],
+  "result": {
+    "amount": 270,
+    "tag": "forge:molten_niob"
+  },
+  "temperature": 250
+}

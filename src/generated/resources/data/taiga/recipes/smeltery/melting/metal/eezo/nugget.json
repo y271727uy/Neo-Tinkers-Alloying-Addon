@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/eezo"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_eezo"
+  },
+  "temperature": 150,
+  "time": 12
+}

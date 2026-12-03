@@ -1,0 +1,23 @@
+{
+  "type": "taiga:ore_swimming",
+  "config": {
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 12,
+    "targets": [
+      {
+        "state": {
+          "Name": "taiga:basalt_block"
+        },
+        "target": {
+          "block_state": {
+            "Name": "minecraft:lava",
+            "Properties": {
+              "level": "0"
+            }
+          },
+          "predicate_type": "minecraft:blockstate_match"
+        }
+      }
+    ]
+  }
+}

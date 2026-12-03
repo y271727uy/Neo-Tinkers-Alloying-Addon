@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/valyrium"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_valyrium"
+  },
+  "temperature": 1500,
+  "time": 27
+}

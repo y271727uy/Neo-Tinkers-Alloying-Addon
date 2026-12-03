@@ -1,0 +1,7 @@
+{
+  "camera": "tconstruct:fluid/molten/camera",
+  "camera_opacity": 0.1,
+  "color": "FF7D77C3",
+  "flowing": "tconstruct:fluid/molten/flowing",
+  "still": "tconstruct:fluid/molten/still"
+}

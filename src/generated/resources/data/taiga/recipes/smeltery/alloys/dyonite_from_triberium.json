@@ -1,0 +1,26 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 270,
+      "fluid": "taiga:molten_triberium"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_fractum"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_seismum"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_osram"
+    }
+  ],
+  "result": {
+    "amount": 270,
+    "tag": "forge:molten_dyonite"
+  },
+  "temperature": 360
+}

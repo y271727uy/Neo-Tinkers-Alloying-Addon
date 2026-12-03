@@ -1,0 +1,12 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "taiga:blind"
+    },
+    {
+      "level": 1,
+      "name": "taiga:catcher"
+    }
+  ]
+}

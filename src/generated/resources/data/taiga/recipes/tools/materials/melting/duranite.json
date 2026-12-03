@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "taiga:duranite",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_duranite"
+  },
+  "temperature": 1100
+}

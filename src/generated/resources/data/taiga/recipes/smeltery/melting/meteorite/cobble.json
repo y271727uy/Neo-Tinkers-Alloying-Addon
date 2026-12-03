@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "taiga:meteorite_cobble_block"
+  },
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_meteorite"
+  },
+  "temperature": 650,
+  "time": 83
+}

@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/ovium"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/ovium"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_ovium"
+  },
+  "temperature": 450,
+  "time": 36
+}

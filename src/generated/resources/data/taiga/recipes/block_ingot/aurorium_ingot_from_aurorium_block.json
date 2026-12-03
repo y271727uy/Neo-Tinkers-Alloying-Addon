@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "taiga:aurorium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "taiga:aurorium_ingot"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/triberium"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_triberium"
+  },
+  "temperature": 250,
+  "time": 120
+}

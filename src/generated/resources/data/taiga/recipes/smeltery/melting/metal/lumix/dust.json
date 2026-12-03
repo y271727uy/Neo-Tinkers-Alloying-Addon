@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/lumix"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/lumix"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_lumix"
+  },
+  "temperature": 150,
+  "time": 27
+}

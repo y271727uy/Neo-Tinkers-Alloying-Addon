@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/duranite"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_duranite"
+  },
+  "temperature": 1100,
+  "time": 69
+}

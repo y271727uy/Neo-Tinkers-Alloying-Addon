@@ -1,0 +1,11 @@
+{
+  "type": "taiga:meteorite",
+  "config": {
+    "center": {
+      "Name": "taiga:duranite_ore"
+    },
+    "hull": {
+      "Name": "taiga:meteorite_block"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/nucleum"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_nucleum"
+  },
+  "temperature": 190,
+  "time": 112
+}

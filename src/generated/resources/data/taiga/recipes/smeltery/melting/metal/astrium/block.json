@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/astrium"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_astrium"
+  },
+  "temperature": 380,
+  "time": 136
+}

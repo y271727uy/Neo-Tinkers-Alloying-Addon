@@ -19,6 +19,17 @@ group = mod_group_id
 
 repositories {
     mavenLocal()
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
 }
 
 base {
@@ -28,9 +39,22 @@ base {
 // Mojang ships Java 17 to end users in 1.20.1, so mods should target Java 17.
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
+// GameTests live in their own source set so they never end up in the released jar
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+configurations {
+    gametestImplementation.extendsFrom implementation
+    gametestRuntimeOnly.extendsFrom runtimeOnly
+}
+
 legacyForge {
     // Specify the version of MinecraftForge to use.
     version = project.minecraft_version + '-' + project.forge_version
+    addModdingDependenciesTo sourceSets.gametest
 
     parchment {
         mappingsVersion = project.parchment_mappings_version
@@ -61,6 +85,7 @@ legacyForge {
         // The gametest system is also enabled by default for other run configs under the /test command.
         gameTestServer {
             type = "gameTestServer"
+            sourceSet = sourceSets.gametest
             systemProperty 'forge.enabledGameTestNamespaces', project.mod_id
         }
 
@@ -71,7 +96,7 @@ legacyForge {
             // gameDirectory = project.file('run-data')
 
             // Specify the modid for data generation, where to output the resulting resource, and where to look for existing resources.
-            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--existing-mod', 'tconstruct', '--existing-mod', 'mantle', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
         }
 
         // applies to all the run configs above
@@ -97,6 +122,7 @@ legacyForge {
         // but multi mod projects should define one per mod
         "${mod_id}" {
             sourceSet(sourceSets.main)
+            sourceSet(sourceSets.gametest)
         }
     }
 }
@@ -116,6 +142,10 @@ obfuscation {
 }
 
 dependencies {
+    // Tinkers' Construct + Mantle (via Modrinth Maven)
+    modImplementation "maven.modrinth:mantle:${mantle_version}"
+    modImplementation "maven.modrinth:tinkers-construct:${tconstruct_version}"
+
     // If you wish to declare dependencies against mods, make sure to use the 'mod*' configurations so that they're remapped.
 	// See https://github.com/neoforged/ModDevGradle/blob/main/LEGACY.md#remapping-mod-dependencies for more information.
 	
@@ -174,7 +204,9 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_license              : mod_license,
             mod_version              : mod_version,
             mod_authors              : mod_authors,
-            mod_description          : mod_description
+            mod_description          : mod_description,
+            tconstruct_version       : tconstruct_version,
+            mantle_version           : mantle_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties

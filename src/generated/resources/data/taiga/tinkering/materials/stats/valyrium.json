@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "tconstruct:binding": {},
+    "tconstruct:handle": {
+      "durability": 0.3,
+      "melee_damage": 0.0,
+      "melee_speed": 0.0,
+      "mining_speed": 0.0
+    },
+    "tconstruct:head": {
+      "durability": 1111,
+      "melee_attack": 4.8,
+      "mining_speed": 5.37,
+      "mining_tier": "taiga:valyrium"
+    }
+  }
+}

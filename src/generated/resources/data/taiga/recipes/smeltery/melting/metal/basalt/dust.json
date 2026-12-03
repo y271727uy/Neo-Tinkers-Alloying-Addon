@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/basalt"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/basalt"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_basalt"
+  },
+  "temperature": 250,
+  "time": 30
+}

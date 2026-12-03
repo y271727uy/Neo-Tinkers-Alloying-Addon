@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/niob"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/niob"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_niob"
+  },
+  "temperature": 250,
+  "time": 30
+}

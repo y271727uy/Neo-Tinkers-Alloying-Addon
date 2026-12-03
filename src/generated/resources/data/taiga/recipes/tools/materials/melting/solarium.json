@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "taiga:solarium",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_solarium"
+  },
+  "temperature": 1200
+}

@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "taiga:basalt",
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_basalt"
+  },
+  "temperature": 250
+}

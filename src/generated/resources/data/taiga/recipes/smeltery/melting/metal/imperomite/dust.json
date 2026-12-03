@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/imperomite"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/imperomite"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_imperomite"
+  },
+  "temperature": 600,
+  "time": 40
+}

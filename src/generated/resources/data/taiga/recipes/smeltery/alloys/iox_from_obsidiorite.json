@@ -1,0 +1,26 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 180,
+      "fluid": "taiga:molten_eezo"
+    },
+    {
+      "amount": 180,
+      "fluid": "taiga:molten_abyssum"
+    },
+    {
+      "amount": 180,
+      "fluid": "taiga:molten_osram"
+    },
+    {
+      "amount": 810,
+      "fluid": "taiga:molten_obsidiorite"
+    }
+  ],
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_iox"
+  },
+  "temperature": 600
+}

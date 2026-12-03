@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": {
+    "tag": "tconstruct:casts/multi_use/gem"
+  },
+  "cooling_time": 64,
+  "fluid": {
+    "amount": 72,
+    "tag": "forge:molten_dilithium"
+  },
+  "result": "taiga:dilithium_crystal"
+}

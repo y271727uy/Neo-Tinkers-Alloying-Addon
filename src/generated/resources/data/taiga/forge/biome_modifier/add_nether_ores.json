@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": [
+    "taiga:ore_tiberium",
+    "taiga:ore_prometheum",
+    "taiga:ore_valyrium",
+    "taiga:ore_osram"
+  ],
+  "step": "underground_ores"
+}

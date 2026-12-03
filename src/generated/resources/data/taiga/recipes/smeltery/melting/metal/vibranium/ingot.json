@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/vibranium"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_vibranium"
+  },
+  "temperature": 1500,
+  "time": 80
+}

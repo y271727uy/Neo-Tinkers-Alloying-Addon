@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/triberium"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_triberium"
+  },
+  "temperature": 250,
+  "time": 13
+}

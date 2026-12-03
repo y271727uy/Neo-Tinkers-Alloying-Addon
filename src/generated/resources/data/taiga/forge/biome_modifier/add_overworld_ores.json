@@ -1,0 +1,16 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "taiga:basalt_block",
+    "taiga:ore_eezo",
+    "taiga:ore_karmesine",
+    "taiga:ore_ovium",
+    "taiga:ore_jauxum",
+    "taiga:ore_vibranium",
+    "taiga:ore_vibranium_2",
+    "taiga:ore_dilithium",
+    "taiga:meteorite"
+  ],
+  "step": "underground_ores"
+}

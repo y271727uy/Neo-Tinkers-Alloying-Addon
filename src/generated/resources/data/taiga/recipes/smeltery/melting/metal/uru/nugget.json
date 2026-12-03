@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/uru"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_uru"
+  },
+  "temperature": 900,
+  "time": 21
+}

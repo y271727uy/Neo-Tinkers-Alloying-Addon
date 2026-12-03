@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/palladium"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_palladium"
+  },
+  "temperature": 390,
+  "time": 15
+}

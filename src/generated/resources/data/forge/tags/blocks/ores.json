@@ -1,0 +1,19 @@
+{
+  "values": [
+    "#forge:ores/tiberium",
+    "#forge:ores/aurorium",
+    "#forge:ores/prometheum",
+    "#forge:ores/duranite",
+    "#forge:ores/valyrium",
+    "#forge:ores/vibranium",
+    "#forge:ores/karmesine",
+    "#forge:ores/ovium",
+    "#forge:ores/jauxum",
+    "#forge:ores/palladium",
+    "#forge:ores/uru",
+    "#forge:ores/osram",
+    "#forge:ores/eezo",
+    "#forge:ores/abyssum",
+    "#forge:ores/dilithium"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/violium"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/violium"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_violium"
+  },
+  "temperature": 550,
+  "time": 39
+}

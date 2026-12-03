@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/adamant"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_adamant"
+  },
+  "temperature": 1350,
+  "time": 76
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/lumix"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_lumix"
+  },
+  "temperature": 150,
+  "time": 107
+}

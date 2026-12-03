@@ -1,0 +1,17 @@
+{
+  "values": [
+    "taiga:prometheum_ore",
+    "taiga:duranite_ore",
+    "taiga:palladium_ore",
+    "taiga:prometheum_block",
+    "taiga:duranite_block",
+    "taiga:palladium_block",
+    "taiga:proxii_block",
+    "taiga:imperomite_block",
+    "taiga:dyonite_block",
+    "taiga:niob_block",
+    "taiga:iox_block",
+    "taiga:obsidiorite_cobble_block",
+    "taiga:obsidiorite_block"
+  ]
+}

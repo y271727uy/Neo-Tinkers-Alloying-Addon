@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "taiga:obsidiorite_cobble_block"
+  },
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_obsidiorite"
+  },
+  "temperature": 750,
+  "time": 88
+}

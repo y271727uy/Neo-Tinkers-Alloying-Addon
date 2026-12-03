@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/yrdeen"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_yrdeen"
+  },
+  "temperature": 410,
+  "time": 47
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/aurorium"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_aurorium"
+  },
+  "temperature": 450,
+  "time": 16
+}

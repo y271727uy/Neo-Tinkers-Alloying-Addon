@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/niob"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_niob"
+  },
+  "temperature": 250,
+  "time": 40
+}

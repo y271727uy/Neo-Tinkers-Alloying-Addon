@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/palladium"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_palladium"
+  },
+  "temperature": 390,
+  "time": 137
+}

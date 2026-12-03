@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/dilithium"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_dilithium"
+  },
+  "temperature": 1200,
+  "time": 216
+}

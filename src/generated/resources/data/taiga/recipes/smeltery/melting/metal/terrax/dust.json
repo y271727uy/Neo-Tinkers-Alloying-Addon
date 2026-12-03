@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/terrax"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/terrax"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_terrax"
+  },
+  "temperature": 550,
+  "time": 39
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/iox"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_iox"
+  },
+  "temperature": 600,
+  "time": 18
+}

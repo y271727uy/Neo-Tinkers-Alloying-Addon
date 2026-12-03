@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/fractum"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/fractum"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_fractum"
+  },
+  "temperature": 450,
+  "time": 36
+}

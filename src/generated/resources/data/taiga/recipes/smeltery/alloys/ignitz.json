@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 180,
+      "fluid": "tconstruct:molten_debris"
+    },
+    {
+      "amount": 180,
+      "fluid": "taiga:molten_terrax"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_osram"
+    }
+  ],
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_ignitz"
+  },
+  "temperature": 650
+}

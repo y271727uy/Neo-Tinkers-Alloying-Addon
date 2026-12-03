@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/solarium"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_solarium"
+  },
+  "temperature": 1200,
+  "time": 24
+}

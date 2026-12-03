@@ -1,0 +1,12 @@
+{
+  "type": "taiga:cube",
+  "config": {
+    "center": {
+      "Name": "taiga:uru_ore"
+    },
+    "hull": {
+      "Name": "taiga:obsidiorite_block"
+    },
+    "max_size": 3
+  }
+}

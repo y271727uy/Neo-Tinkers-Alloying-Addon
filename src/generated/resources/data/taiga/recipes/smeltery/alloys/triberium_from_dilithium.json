@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 450,
+      "fluid": "taiga:molten_tiberium"
+    },
+    {
+      "amount": 180,
+      "fluid": "taiga:molten_dilithium"
+    }
+  ],
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_triberium"
+  },
+  "temperature": 250
+}

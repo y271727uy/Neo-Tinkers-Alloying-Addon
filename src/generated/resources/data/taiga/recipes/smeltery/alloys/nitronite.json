@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 540,
+      "fluid": "tconstruct:magma"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_osram"
+    }
+  ],
+  "result": {
+    "amount": 540,
+    "tag": "forge:molten_nitronite"
+  },
+  "temperature": 1500
+}

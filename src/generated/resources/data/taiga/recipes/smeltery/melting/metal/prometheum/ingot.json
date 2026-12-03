@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:ingots/prometheum"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_prometheum"
+  },
+  "temperature": 550,
+  "time": 52
+}

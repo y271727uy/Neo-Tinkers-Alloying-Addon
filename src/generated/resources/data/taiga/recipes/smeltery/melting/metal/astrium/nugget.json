@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/astrium"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_astrium"
+  },
+  "temperature": 380,
+  "time": 15
+}

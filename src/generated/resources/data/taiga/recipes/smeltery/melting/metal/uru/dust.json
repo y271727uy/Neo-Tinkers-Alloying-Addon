@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/uru"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/uru"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_uru"
+  },
+  "temperature": 900,
+  "time": 47
+}

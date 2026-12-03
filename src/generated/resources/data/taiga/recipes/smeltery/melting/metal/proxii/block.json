@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/proxii"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_proxii"
+  },
+  "temperature": 450,
+  "time": 144
+}

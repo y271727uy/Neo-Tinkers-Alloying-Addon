@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/ignitz"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/ignitz"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_ignitz"
+  },
+  "temperature": 650,
+  "time": 41
+}

@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/nihilite"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/nihilite"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_nihilite"
+  },
+  "temperature": 280,
+  "time": 31
+}

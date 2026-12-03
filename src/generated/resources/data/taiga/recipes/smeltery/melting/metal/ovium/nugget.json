@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/ovium"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_ovium"
+  },
+  "temperature": 450,
+  "time": 16
+}

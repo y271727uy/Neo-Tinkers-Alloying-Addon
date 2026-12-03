@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "amount": 270,
+      "fluid": "taiga:molten_tiberium"
+    },
+    {
+      "amount": 270,
+      "fluid": "tconstruct:molten_obsidian"
+    },
+    {
+      "amount": 90,
+      "fluid": "taiga:molten_abyssum"
+    }
+  ],
+  "result": {
+    "amount": 180,
+    "tag": "forge:molten_fractum"
+  },
+  "temperature": 450
+}

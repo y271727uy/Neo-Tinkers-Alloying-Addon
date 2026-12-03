@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "taiga:solarium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "taiga:solarium_ingot"
+  }
+}

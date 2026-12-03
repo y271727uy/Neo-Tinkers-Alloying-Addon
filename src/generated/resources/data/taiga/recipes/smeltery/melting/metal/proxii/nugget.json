@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:nuggets/proxii"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "forge:molten_proxii"
+  },
+  "temperature": 450,
+  "time": 16
+}

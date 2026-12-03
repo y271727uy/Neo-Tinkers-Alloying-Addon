@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "forge:dusts/adamant"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dusts/adamant"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "forge:molten_adamant"
+  },
+  "temperature": 1350,
+  "time": 57
+}

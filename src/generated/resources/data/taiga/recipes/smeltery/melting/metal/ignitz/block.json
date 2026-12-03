@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/ignitz"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "forge:molten_ignitz"
+  },
+  "temperature": 650,
+  "time": 166
+}

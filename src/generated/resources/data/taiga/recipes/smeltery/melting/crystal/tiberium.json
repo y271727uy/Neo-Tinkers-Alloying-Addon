@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "taiga:tiberium_crystal"
+  },
+  "result": {
+    "amount": 72,
+    "tag": "forge:molten_tiberium"
+  },
+  "temperature": 100,
+  "time": 25
+}
