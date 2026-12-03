@@ -250,7 +250,8 @@ public abstract class TaigaChineseLangProvider extends LanguageProvider {
 
     /**
      * Traditional Chinese, following the zh_TW.lang shipped with TAIGA 1.12.2, an independent translation using
-     * Taiwanese Minecraft terms (a block of metal is a 磚, like vanilla's 鐵磚).
+     * Taiwanese Minecraft terms (a block of metal is a 磚, like vanilla's 鐵磚). Ported (移植, "transplant") is 傳送,
+     * as the trait teleports.
      */
     public static class Traditional extends TaigaChineseLangProvider {
         private static final Map<String, String> METALS = Map.ofEntries(
@@ -370,7 +371,7 @@ public abstract class TaigaChineseLangProvider extends LanguageProvider {
                 "常見方塊有時會變成另一種常見方塊，而不是被破壞。");
             modifier("naturebound", "自然綁定", "你是周遭的一份子！",
                 "用材料修復的效果大幅減弱，但站在草地或樹葉上會修復工具，在其他地方則會損耗。");
-            modifier("ported", "移植", "帶我回城！",
+            modifier("ported", "傳送", "帶我回城！",
                 "右鍵向上傳送，消耗剩餘耐久度的一半。");
             modifier("pulverizing", "粉碎", "粉碎他！",
                 "工具損傷越重挖得越快，但方塊經常不掉落物品。");
