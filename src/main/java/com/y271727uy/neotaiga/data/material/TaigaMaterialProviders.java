@@ -1,7 +1,7 @@
 package com.y271727uy.neotaiga.data.material;
 
-import com.y271727uy.neotaiga.common.registry.TaigaFluids;
 import com.y271727uy.neotaiga.data.material.TaigaMaterials.Mat;
+import com.y271727uy.neotaiga.registry.TaigaFluids;
 import net.minecraft.data.PackOutput;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import slimeknights.tconstruct.library.client.data.material.AbstractMaterialRenderInfoProvider;

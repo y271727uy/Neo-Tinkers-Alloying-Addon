@@ -1,14 +1,15 @@
 package com.y271727uy.neotaiga.data;
 
 import com.y271727uy.neotaiga.NeoTaiga;
-import com.y271727uy.neotaiga.common.registry.TaigaBlocks;
-import com.y271727uy.neotaiga.common.registry.TaigaFluids;
-import com.y271727uy.neotaiga.common.registry.TaigaItems;
-import com.y271727uy.neotaiga.data.material.TaigaMaterials;
 import com.y271727uy.neotaiga.data.material.TaigaMaterials.Mat;
+import com.y271727uy.neotaiga.data.material.TaigaMaterials;
+import com.y271727uy.neotaiga.registry.TaigaBlocks;
+import com.y271727uy.neotaiga.registry.TaigaFluids;
+import com.y271727uy.neotaiga.registry.TaigaItems;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.FinishedRecipe;
 import net.minecraft.data.recipes.RecipeCategory;
+import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.resources.ResourceLocation;
@@ -16,10 +17,9 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.material.Fluid;
+import net.minecraftforge.common.crafting.conditions.IConditionBuilder;
 import net.minecraftforge.registries.RegistryObject;
 import slimeknights.mantle.registration.object.FluidObject;
-import net.minecraft.data.recipes.RecipeProvider;
-import net.minecraftforge.common.crafting.conditions.IConditionBuilder;
 import slimeknights.tconstruct.fluids.TinkerFluids;
 import slimeknights.tconstruct.library.data.recipe.IMaterialRecipeHelper;
 import slimeknights.tconstruct.library.data.recipe.ISmelteryRecipeHelper;
@@ -32,7 +32,7 @@ import slimeknights.tconstruct.smeltery.TinkerSmeltery;
 
 import java.util.function.Consumer;
 
-import static com.y271727uy.neotaiga.common.registry.TaigaFluids.*;
+import static com.y271727uy.neotaiga.registry.TaigaFluids.*;
 
 /** Crafting, smeltery, alloy and material recipes */
 public class TaigaRecipeProvider extends RecipeProvider implements IConditionBuilder, ISmelteryRecipeHelper, IMaterialRecipeHelper {

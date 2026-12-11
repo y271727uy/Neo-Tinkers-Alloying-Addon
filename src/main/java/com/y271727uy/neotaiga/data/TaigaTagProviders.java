@@ -1,10 +1,11 @@
 package com.y271727uy.neotaiga.data;
 
 import com.y271727uy.neotaiga.NeoTaiga;
-import com.y271727uy.neotaiga.common.block.BasicBlock;
-import com.y271727uy.neotaiga.common.registry.TaigaBlocks;
-import com.y271727uy.neotaiga.common.registry.TaigaFluids;
-import com.y271727uy.neotaiga.common.registry.TaigaItems;
+import com.y271727uy.neotaiga.block.BasicBlock;
+import com.y271727uy.neotaiga.registry.TaigaBlocks;
+import com.y271727uy.neotaiga.registry.TaigaFluids;
+import com.y271727uy.neotaiga.registry.TaigaItems;
+import com.y271727uy.neotaiga.registry.TaigaTiers;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.FluidTagsProvider;
@@ -69,9 +70,9 @@ public final class TaigaTagProviders {
                     .filter(e -> !e.getKey().equals("meteorite") && !e.getKey().equals("obsidiorite") && !e.getKey().equals("basalt"))
                     .map(e -> e.getValue().get()).toArray(Block[]::new));
             // keep the tier tag chain intact for the tags we add
-            tag(com.y271727uy.neotaiga.common.TaigaTiers.NEEDS_DURANITE_TOOL);
-            tag(com.y271727uy.neotaiga.common.TaigaTiers.NEEDS_VALYRIUM_TOOL);
-            tag(com.y271727uy.neotaiga.common.TaigaTiers.NEEDS_VIBRANIUM_TOOL);
+            tag(TaigaTiers.NEEDS_DURANITE_TOOL);
+            tag(TaigaTiers.NEEDS_VALYRIUM_TOOL);
+            tag(TaigaTiers.NEEDS_VIBRANIUM_TOOL);
         }
     }
 

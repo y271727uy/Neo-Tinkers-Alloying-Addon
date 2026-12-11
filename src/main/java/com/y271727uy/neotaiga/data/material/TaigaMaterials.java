@@ -1,7 +1,7 @@
 package com.y271727uy.neotaiga.data.material;
 
 import com.y271727uy.neotaiga.NeoTaiga;
-import com.y271727uy.neotaiga.common.TaigaTiers;
+import com.y271727uy.neotaiga.registry.TaigaTiers;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.Tiers;
 import slimeknights.tconstruct.library.materials.definition.MaterialId;
@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-import static com.y271727uy.neotaiga.common.registry.TaigaModifiers.*;
+import static com.y271727uy.neotaiga.registry.TaigaModifiers.*;
 import static slimeknights.tconstruct.library.data.material.AbstractMaterialDataProvider.ORDER_END;
 import static slimeknights.tconstruct.library.data.material.AbstractMaterialDataProvider.ORDER_GENERAL;
 import static slimeknights.tconstruct.library.data.material.AbstractMaterialDataProvider.ORDER_NETHER;

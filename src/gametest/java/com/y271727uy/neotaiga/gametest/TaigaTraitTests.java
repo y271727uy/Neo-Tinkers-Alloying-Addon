@@ -1,8 +1,8 @@
 package com.y271727uy.neotaiga.gametest;
 
 import com.y271727uy.neotaiga.NeoTaiga;
-import com.y271727uy.neotaiga.common.modifier.TaigaModifier;
-import com.y271727uy.neotaiga.common.registry.TaigaBlocks;
+import com.y271727uy.neotaiga.modifier.TaigaModifier;
+import com.y271727uy.neotaiga.registry.TaigaBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;

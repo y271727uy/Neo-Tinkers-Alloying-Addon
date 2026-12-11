@@ -1,13 +1,13 @@
 package com.y271727uy.neotaiga;
 
 import com.mojang.logging.LogUtils;
-import com.y271727uy.neotaiga.common.TaigaTiers;
-import com.y271727uy.neotaiga.common.registry.TaigaBlocks;
-import com.y271727uy.neotaiga.common.registry.TaigaCreativeTabs;
-import com.y271727uy.neotaiga.common.registry.TaigaFeatures;
-import com.y271727uy.neotaiga.common.registry.TaigaFluids;
-import com.y271727uy.neotaiga.common.registry.TaigaItems;
-import com.y271727uy.neotaiga.common.registry.TaigaModifiers;
+import com.y271727uy.neotaiga.registry.TaigaBlocks;
+import com.y271727uy.neotaiga.registry.TaigaCreativeTabs;
+import com.y271727uy.neotaiga.registry.TaigaFeatures;
+import com.y271727uy.neotaiga.registry.TaigaFluids;
+import com.y271727uy.neotaiga.registry.TaigaItems;
+import com.y271727uy.neotaiga.registry.TaigaModifiers;
+import com.y271727uy.neotaiga.registry.TaigaTiers;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;

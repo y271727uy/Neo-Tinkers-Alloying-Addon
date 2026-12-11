@@ -1,10 +1,10 @@
 package com.y271727uy.neotaiga.gametest;
 
 import com.y271727uy.neotaiga.NeoTaiga;
-import com.y271727uy.neotaiga.common.TaigaTiers;
-import com.y271727uy.neotaiga.common.modifier.TaigaModifier;
-import com.y271727uy.neotaiga.common.registry.TaigaFluids;
-import com.y271727uy.neotaiga.common.registry.TaigaItems;
+import com.y271727uy.neotaiga.modifier.TaigaModifier;
+import com.y271727uy.neotaiga.registry.TaigaFluids;
+import com.y271727uy.neotaiga.registry.TaigaItems;
+import com.y271727uy.neotaiga.registry.TaigaTiers;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.world.item.ItemStack;

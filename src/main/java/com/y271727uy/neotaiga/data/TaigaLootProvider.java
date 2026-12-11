@@ -1,13 +1,14 @@
 package com.y271727uy.neotaiga.data;
 
-import com.y271727uy.neotaiga.common.block.MeteoriteRockBlock;
-import com.y271727uy.neotaiga.common.registry.TaigaBlocks;
-import com.y271727uy.neotaiga.common.registry.TaigaItems;
+import com.y271727uy.neotaiga.block.MeteoriteRockBlock;
+import com.y271727uy.neotaiga.registry.TaigaBlocks;
+import com.y271727uy.neotaiga.registry.TaigaItems;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.data.loot.LootTableProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.LiquidBlock;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraftforge.registries.RegistryObject;
 
@@ -36,7 +37,7 @@ public class TaigaLootProvider extends LootTableProvider {
                     add(block, b -> createOreDrop(b, TaigaItems.TIBERIUM_CRYSTAL.get()));
                 } else if (block == TaigaBlocks.DILITHIUM_ORE.get()) {
                     add(block, b -> createOreDrop(b, TaigaItems.DILITHIUM_CRYSTAL.get()));
-                } else if (!(block instanceof net.minecraft.world.level.block.LiquidBlock)) {
+                } else if (!(block instanceof LiquidBlock)) {
                     dropSelf(block);
                 }
             }
@@ -45,7 +46,7 @@ public class TaigaLootProvider extends LootTableProvider {
         @Override
         protected Iterable<Block> getKnownBlocks() {
             return TaigaBlocks.BLOCKS.getEntries().stream().map(RegistryObject::get)
-                .filter(b -> !(b instanceof net.minecraft.world.level.block.LiquidBlock))
+                .filter(b -> !(b instanceof LiquidBlock))
                 .toList();
         }
     }

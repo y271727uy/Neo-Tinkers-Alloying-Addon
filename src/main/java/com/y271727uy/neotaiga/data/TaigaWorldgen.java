@@ -1,9 +1,9 @@
 package com.y271727uy.neotaiga.data;
 
 import com.y271727uy.neotaiga.NeoTaiga;
-import com.y271727uy.neotaiga.common.registry.TaigaBlocks;
-import com.y271727uy.neotaiga.common.registry.TaigaFeatures;
-import com.y271727uy.neotaiga.common.world.feature.TwoStateConfiguration;
+import com.y271727uy.neotaiga.registry.TaigaBlocks;
+import com.y271727uy.neotaiga.registry.TaigaFeatures;
+import com.y271727uy.neotaiga.world.feature.TwoStateConfiguration;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.HolderSet;

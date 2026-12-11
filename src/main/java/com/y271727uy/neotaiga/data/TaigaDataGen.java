@@ -1,6 +1,11 @@
 package com.y271727uy.neotaiga.data;
 
 import com.y271727uy.neotaiga.NeoTaiga;
+import com.y271727uy.neotaiga.data.fluid.TaigaFluidEffectProvider;
+import com.y271727uy.neotaiga.data.fluid.TaigaFluidTextureProvider;
+import com.y271727uy.neotaiga.data.lang.SimplifiedChineseLangProvider;
+import com.y271727uy.neotaiga.data.lang.TaigaLangProvider;
+import com.y271727uy.neotaiga.data.lang.TraditionalChineseLangProvider;
 import com.y271727uy.neotaiga.data.material.TaigaMaterialProviders;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -60,7 +65,7 @@ public final class TaigaDataGen {
         generator.addProvider(client, new FluidBucketModelProvider(output, NeoTaiga.MODID));
         generator.addProvider(client, new FluidBlockstateModelProvider(output, NeoTaiga.MODID));
         generator.addProvider(client, new TaigaLangProvider(output));
-        generator.addProvider(client, new TaigaChineseLangProvider.Simplified(output));
-        generator.addProvider(client, new TaigaChineseLangProvider.Traditional(output));
+        generator.addProvider(client, new SimplifiedChineseLangProvider(output));
+        generator.addProvider(client, new TraditionalChineseLangProvider(output));
     }
 }
